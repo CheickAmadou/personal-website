@@ -12,8 +12,8 @@ export const projects: Project[] = [
   {
     title: 'DodgeHours',
     description:
-      "Live hours, open-rec court schedules, and crowd levels for Columbia's Dodge Fitness Center. Vanilla-JS PWA (offline shell, Web Push alerts) over Node serverless functions with Redis; a Python pipeline with 142 tests scrapes PE & Rec calendar feeds and IMLeagues daily via GitHub Actions.",
-    tags: ['JavaScript', 'PWA', 'Node.js', 'Python', 'Redis', 'Vercel'],
+      "Progressive web app showing Columbia students which Dodge Fitness Center courts are open for their sport, plus open-rec, pool and PE hours and live crowd levels. 700+ unique visitors and 1,000+ page views. A Python pipeline (142 tests) merges PE & Rec calendar feeds and IMLeagues into one court-by-court schedule daily via GitHub Actions; Web Push alerts run on Vercel serverless functions with Redis.",
+    tags: ['JavaScript', 'Python', 'PWA', 'Web Push', 'Vercel', 'GitHub Actions'],
     liveUrl: 'https://dodgehours.com',
     featured: true,
   },
